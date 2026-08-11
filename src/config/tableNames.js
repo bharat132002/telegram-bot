@@ -1,0 +1,15 @@
+module.exports = {
+  USERS_PERMISSIONS: "users_permissions",
+  TELEGRAM_ACCOUNTS: "telegram_accounts",
+  TELEGRAM_GROUPS: "telegram_groups",
+  MESSAGE_TEMPLATES: "message_templates",
+  CAMPAIGNS: "campaigns",
+  SCHEDULES: "schedules",
+  JOBS: "jobs",
+  EXECUTION_LOGS: "execution_logs",
+  ANALYTICS_DAILY: "analytics_daily",
+  EMERGENCY_CONTROLS: "emergency_controls",
+  AUDIT_LOGS: "audit_logs",
+  SYSTEM_SETTINGS: "system_settings",
+  SYSTEM_HEALTH: "system_health",
+};
